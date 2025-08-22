@@ -1,0 +1,51 @@
+Student_ID,Name,Age,Gender,Subject,Score,Attendance_Percentage,Exam_Date,Grade,Email
+1,John Doe,18,Male,Mathematics,85,92.5,2025-03-15,A,john.doe@school.edu
+2,,17,Female,Physics,-5,105.0,2025-02-30,B,
+3,Sarah Smith,19,Female,Chemistry,78,88.2,15-03-2025,C,sarah.smith@
+4,Alex Johnson,17,Male,Biology,92,95.5,2025-04-31,A,alex.j@school.edu
+5,Emma Brown,150,Femal,Mathematics,105,110.0,2025-03-15,A+,emma.brown@school.edu
+6,Michael Clark,17,Male,Physics,82,76.3,2025-03-15,B,michael.clark@
+7,1,16,Female,Chemistry,74,89.9,2025-03-15,C,olivia.garcia@school.edu
+8,Noah Martinez,17,Male,Mathematics,88,93.0,2025-03-15,B+,noah.martinez@school.edu
+9,Isabella Lopez,18,Female,Biology,95,97.5,2025-03-15,A,isabella.lopez@school.edu
+10,Ethan Gonzalez,19,Male,Physics,72,85.0,2025-03-15,D,ethan.gonzalez@school.edu
+11,Mia Wilson,17,Female,Mathematics,83,91.2,2025-03-15,B,mia.wilson@school.edu
+12,James Anderson,16,Male,Chemistry,79,88.7,2025-03-15,C,james.anderson@school.edu
+13,Charlotte Thomas,18,Female,Biology,91,94.3,2025-03-15,A,charlotte.thomas@school.edu
+14,Benjamin White,17,Male,Physics,68,82.1,2025-03-15,F,benjamin.white@school.edu
+15,Amelia Harris,16,Female,Mathematics,89,96.0,2025-03-15,B+,amelia.harris@school.edu
+16,William Martin,17,Male,Chemistry,75,87.4,2025-03-15,C,william.martin@school.edu
+17,Sophia Jackson,18,Female,Biology,93,98.2,2025-03-15,A,sophia.jackson@school.edu
+18,Daniel Thompson,19,Male,Physics,81,89.9,2025-03-15,B,daniel.thompson@school.edu
+19,Emily Garcia,17,Female,Mathematics,84,92.7,2025-03-15,B,emily.garcia@school.edu
+20,Matthew Rodriguez,16,Male,Chemistry,77,86.5,2025-03-15,C,matthew.rodriguez@school.edu
+21,Abigail Lee,17,Female,Biology,90,95.1,2025-03-15,A,abigail.lee@school.edu
+22,David Walker,18,Male,Physics,73,84.3,2025-03-15,C,david.walker@school.edu
+23,Elizabeth Hall,17,Female,Mathematics,87,94.8,2025-03-15,B+,elizabeth.hall@school.edu
+24,Joseph Allen,16,Male,Chemistry,76,85.9,2025-03-15,C,joseph.allen@school.edu
+25,Samantha Young,17,Female,Biology,94,97.6,2025-03-15,A,samantha.young@school.edu
+26,Andrew Hernandez,18,Male,Physics,80,88.0,2025-03-15,B,andrew.hernandez@school.edu
+27,Madison King,17,Female,Mathematics,86,93.4,2025-03-15,B,madison.king@school.edu
+28,Christopher Wright,16,Male,Chemistry,78,87.1,2025-03-15,C,christopher.wright@school.edu
+29,Avery Scott,17,Female,Biology,92,96.9,2025-03-15,A,avery.scott@school.edu
+30,Joshua Green,18,Male,Physics,75,83.7,2025-03-15,C,joshua.green@school.edu
+31,Ella Adams,17,Female,Mathematics,85,92.3,2025-03-15,B,ella.adams@school.edu
+32,Alexander Baker,16,Male,Chemistry,74,84.6,2025-03-15,C,alexander.baker@school.edu
+33,Scarlett Nelson,17,Female,Biology,91,95.8,2025-03-15,A,scarlett.nelson@school.edu
+34,Lucas Carter,18,Male,Physics,79,86.2,2025-03-15,B,lucas.carter@school.edu
+35,Chloe Mitchell,17,Female,Mathematics,88,94.1,2025-03-15,B+,chloe.mitchell@school.edu
+36,Ryan Perez,16,Male,Chemistry,73,82.9,2025-03-15,C,ryan.perez@school.edu
+37,Lily Roberts,17,Female,Biology,93,97.3,2025-03-15,A,lily.roberts@school.edu
+38,Nathan Turner,18,Male,Physics,82,89.5,2025-03-15,B,nathan.turner@school.edu
+39,Grace Phillips,17,Female,Mathematics,84,91.8,2025-03-15,B,grace.phillips@school.edu
+40,Isaac Campbell,16,Male,Chemistry,75,83.4,2025-03-15,C,isaac.campbell@school.edu
+41,Hannah Parker,17,Female,Biology,90,96.2,2025-03-15,A,hannah.parker@school.edu
+42,Caleb Evans,18,Male,Physics,77,85.7,2025-03-15,C,caleb.evans@school.edu
+43,Victoria Edwards,17,Female,Mathematics,89,95.0,2025-03-15,B+,victoria.edwards@school.edu
+44,Christian Collins,16,Male,Chemistry,76,84.1,2025-03-15,C,christian.collins@school.edu
+45,Zoey Stewart,17,Female,Biology,94,98.0,2025-03-15,A,zoey.stewart@school.edu
+46,Dylan Sanchez,18,Male,Physics,81,87.9,2025-03-15,B,dylan.sanchez@school.edu
+47,Addison Morris,17,Female,Mathematics,87,93.7,2025-03-15,B+,addison.morris@school.edu
+48,Leah Rogers,16,Female,Chemistry,74,82.5,2025-03-15,C,leah.rogers@school.edu
+49,Dominic Reed,17,Male,Biology,92,97.1,2025-03-15,A,dominic.reed@school.edu
+50,1,17,Male,Mathematics,85,92.5,2025-03-15,A,john.doe@school.edu
